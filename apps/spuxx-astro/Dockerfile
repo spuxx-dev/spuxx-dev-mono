@@ -1,6 +1,5 @@
 # Build stage
 FROM node:26.14.0 AS build
-RUN apk add g++ make py3-pip
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN corepack enable

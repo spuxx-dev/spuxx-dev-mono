@@ -57,8 +57,8 @@ importers:
         specifier: 2.1.5
         version: 2.1.5(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1)))
       '@spuxx/solid':
-        specifier: 1.9.0
-        version: 1.9.0(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)
+        specifier: 2.0.3
+        version: 2.0.3(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)
       astro:
         specifier: 7.4.13
         version: 7.4.13(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1)
@@ -91,8 +91,8 @@ importers:
         specifier: 2.1.5
         version: 2.1.5(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1)))
       '@spuxx/solid':
-        specifier: 1.9.0
-        version: 1.9.0(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)
+        specifier: 2.0.3
+        version: 2.0.3(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)
       iconify-icon:
         specifier: 3.0.5
         version: 3.0.5
@@ -739,14 +739,14 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@floating-ui/core@1.7.3':
-    resolution: {integrity: sha512-sGnvb5dmrJaKEZ+LDIpguvdX3bDlEllmv4/ClQ9awcmCZrlx5jQyyMWFM5kBI+EyNOCDDiKk8il0zeuX3Zlg/w==}
+  '@floating-ui/core@1.8.0':
+    resolution: {integrity: sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==}
 
-  '@floating-ui/dom@1.7.4':
-    resolution: {integrity: sha512-OOchDgh4F2CchOX94cRVqhvy7b3AFb+/rQXyswmzmGakRfkMgoWVjfnLWkRirfLEfuD4ysVW16eXzwt3jHIzKA==}
+  '@floating-ui/dom@1.8.0':
+    resolution: {integrity: sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg==}
 
-  '@floating-ui/utils@0.2.10':
-    resolution: {integrity: sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ==}
+  '@floating-ui/utils@0.2.12':
+    resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
   '@google-automations/git-file-utils@3.2.1':
     resolution: {integrity: sha512-LYOjAnGu/xtEkYYh6W3/1RmeK9HB/fV+xMe7nHc+WiDYrnxAJWBfcyUucoJtYS8XAhVUzNWrQvYDPRbxe67DNQ==}
@@ -1433,18 +1433,18 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@solid-primitives/memo@1.4.3':
-    resolution: {integrity: sha512-CA+n9yaoqbYm+My5tY2RWb6EE16tVyehM4GzwQF4vCwvjYPAYk1JSRIVuMC0Xuj5ExD2XQJE5E2yAaKY2HTUsg==}
+  '@solid-primitives/memo@1.5.4':
+    resolution: {integrity: sha512-zfhlY5PWtd6EFpLB64wTR5fARBxxHtYs2KDfAWmzetTmamStbskxiBfO/ZmeSxVz+x/orhdURb2LC3VhT32f7w==}
     peerDependencies:
       solid-js: ^1.6.12
 
-  '@solid-primitives/scheduled@1.5.2':
-    resolution: {integrity: sha512-/j2igE0xyNaHhj6kMfcUQn5rAVSTLbAX+CDEBm25hSNBmNiHLu2lM7Usj2kJJ5j36D67bE8wR1hBNA8hjtvsQA==}
+  '@solid-primitives/scheduled@1.5.4':
+    resolution: {integrity: sha512-WiGpLu4xA/QAAeJ901xWGn60Hixb6aQ6nnJBWr4sThrO9g6Dp5Ipxr0+MGpnMv30lEactdRwyYyjldn+SreFKw==}
     peerDependencies:
       solid-js: ^1.6.12
 
-  '@solid-primitives/utils@6.3.2':
-    resolution: {integrity: sha512-hZ/M/qr25QOCcwDPOHtGjxTD8w2mNyVAYvcfgwzBHq2RwNqHNdDNsMZYap20+ruRwW4A3Cdkczyoz0TSxLCAPQ==}
+  '@solid-primitives/utils@6.4.3':
+    resolution: {integrity: sha512-pA2KlF4s+tQEFWB403KY7+iRxykvd6GFjzTazgGSV54hi+p+Q52cChe4kU2+z0ietQu67VmHh7xxNmU1NEqUnw==}
     peerDependencies:
       solid-js: ^1.6.12
 
@@ -1472,8 +1472,8 @@ packages:
       '@modyfi/vite-plugin-yaml':
         optional: true
 
-  '@spuxx/solid@1.9.0':
-    resolution: {integrity: sha512-W8bQfZSdLX1if/Zu7B/WLIkVg/2Fsxt69eeMbDfP2xfrhDLmNIK5lKeX/y3pPxih2lbCz/hwJzPk+3AM89THWw==}
+  '@spuxx/solid@2.0.3':
+    resolution: {integrity: sha512-DQ+FNLRGxUYsBboR1TlzztDmErgBLakeIv/oXHYY0k3PKJE2lsgjZqytCo5dTbPVOLoYjZDiT438DL0gsb6zYg==}
     peerDependencies:
       '@spuxx/browser-utils': '@spuxx/browser-utils@*'
       '@spuxx/js-utils': ^1.3.0
@@ -3469,8 +3469,8 @@ packages:
     peerDependencies:
       solid-js: ^1.8
 
-  solid-prevent-scroll@0.1.10:
-    resolution: {integrity: sha512-KplGPX2GHiWJLZ6AXYRql4M127PdYzfwvLJJXMkO+CMb8Np4VxqDAg5S8jLdwlEuBis/ia9DKw2M8dFx5u8Mhw==}
+  solid-prevent-scroll@0.1.11:
+    resolution: {integrity: sha512-2PComVCDHaQN/5t7ogEqUYeHasritZKXZ8Sb/VLkl0Web8o9YhEwOo8LSujJEahvMlYCNyKt0zRJeHldOAeWZg==}
     peerDependencies:
       solid-js: ^1.8
 
@@ -4676,7 +4676,7 @@ snapshots:
       solid-focus-trap: 0.1.9(solid-js@1.9.11)
       solid-js: 1.9.11
       solid-presence: 0.2.0(solid-js@1.9.11)
-      solid-prevent-scroll: 0.1.10(solid-js@1.9.11)
+      solid-prevent-scroll: 0.1.11(solid-js@1.9.11)
 
   '@corvu/disclosure@0.2.2(solid-js@1.9.11)':
     dependencies:
@@ -4688,18 +4688,18 @@ snapshots:
     dependencies:
       '@corvu/dialog': 0.2.4(solid-js@1.9.11)
       '@corvu/utils': 0.4.2(solid-js@1.9.11)
-      '@solid-primitives/memo': 1.4.3(solid-js@1.9.11)
+      '@solid-primitives/memo': 1.5.4(solid-js@1.9.11)
       solid-js: 1.9.11
       solid-transition-size: 0.1.4(solid-js@1.9.11)
 
   '@corvu/utils@0.3.2(solid-js@1.9.11)':
     dependencies:
-      '@floating-ui/dom': 1.7.4
+      '@floating-ui/dom': 1.8.0
       solid-js: 1.9.11
 
   '@corvu/utils@0.4.2(solid-js@1.9.11)':
     dependencies:
-      '@floating-ui/dom': 1.7.4
+      '@floating-ui/dom': 1.8.0
       solid-js: 1.9.11
 
   '@emmetio/abbreviation@2.3.3':
@@ -4907,16 +4907,16 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@floating-ui/core@1.7.3':
+  '@floating-ui/core@1.8.0':
     dependencies:
-      '@floating-ui/utils': 0.2.10
+      '@floating-ui/utils': 0.2.12
 
-  '@floating-ui/dom@1.7.4':
+  '@floating-ui/dom@1.8.0':
     dependencies:
-      '@floating-ui/core': 1.7.3
-      '@floating-ui/utils': 0.2.10
+      '@floating-ui/core': 1.8.0
+      '@floating-ui/utils': 0.2.12
 
-  '@floating-ui/utils@0.2.10': {}
+  '@floating-ui/utils@0.2.12': {}
 
   '@google-automations/git-file-utils@3.2.1':
     dependencies:
@@ -5469,17 +5469,17 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@solid-primitives/memo@1.4.3(solid-js@1.9.11)':
+  '@solid-primitives/memo@1.5.4(solid-js@1.9.11)':
     dependencies:
-      '@solid-primitives/scheduled': 1.5.2(solid-js@1.9.11)
-      '@solid-primitives/utils': 6.3.2(solid-js@1.9.11)
+      '@solid-primitives/scheduled': 1.5.4(solid-js@1.9.11)
+      '@solid-primitives/utils': 6.4.3(solid-js@1.9.11)
       solid-js: 1.9.11
 
-  '@solid-primitives/scheduled@1.5.2(solid-js@1.9.11)':
+  '@solid-primitives/scheduled@1.5.4(solid-js@1.9.11)':
     dependencies:
       solid-js: 1.9.11
 
-  '@solid-primitives/utils@6.3.2(solid-js@1.9.11)':
+  '@solid-primitives/utils@6.4.3(solid-js@1.9.11)':
     dependencies:
       solid-js: 1.9.11
 
@@ -5515,7 +5515,7 @@ snapshots:
     optionalDependencies:
       '@modyfi/vite-plugin-yaml': 1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))
 
-  '@spuxx/solid@1.9.0(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)':
+  '@spuxx/solid@2.0.3(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.0(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)':
     dependencies:
       '@corvu/accordion': 0.2.5(solid-js@1.9.11)
       '@corvu/dialog': 0.2.4(solid-js@1.9.11)
@@ -5525,7 +5525,7 @@ snapshots:
       iconify-icon: 3.0.5
       solid-js: 1.9.11
 
-  '@spuxx/solid@1.9.0(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)':
+  '@spuxx/solid@2.0.3(@spuxx/browser-utils@1.14.3(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(@spuxx/js-utils@2.1.5(@modyfi/vite-plugin-yaml@1.1.1(rollup@4.63.1)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))))(iconify-icon@3.0.5)(solid-js@1.9.11)':
     dependencies:
       '@corvu/accordion': 0.2.5(solid-js@1.9.11)
       '@corvu/dialog': 0.2.4(solid-js@1.9.11)
@@ -7934,7 +7934,7 @@ snapshots:
       '@corvu/utils': 0.4.2(solid-js@1.9.11)
       solid-js: 1.9.11
 
-  solid-prevent-scroll@0.1.10(solid-js@1.9.11):
+  solid-prevent-scroll@0.1.11(solid-js@1.9.11):
     dependencies:
       '@corvu/utils': 0.4.2(solid-js@1.9.11)
       solid-js: 1.9.11

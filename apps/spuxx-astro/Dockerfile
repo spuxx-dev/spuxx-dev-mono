@@ -2,7 +2,7 @@
 FROM node:26.14.0 AS build
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable
+RUN npm install -g pnpm@9.6.0
 
 # Copy the application folder
 COPY . ./app

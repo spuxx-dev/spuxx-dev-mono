@@ -21,11 +21,15 @@ tokio = { version = "1.45", default-features = false, features = [
 ] }
 async-trait = { version = "0.1" }
 axum = { version = "0.8" }
+axum-extra = { version = "0.10", features = ["cookie-private"] }
+sha2 = "0.10"
 tracing = { version = "0.1" }
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 regex = { version = "1.11" }
 dotenvy = "0.15"
 loco-openapi = { version = "0.1.2", features = ["full"] }
+openidconnect = { version = "4.0.1" }
+reqwest = "0.13.4"
 
 [[bin]]
 name = "spuxx_loco-cli"

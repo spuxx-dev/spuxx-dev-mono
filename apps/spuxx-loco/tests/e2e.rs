@@ -19,6 +19,10 @@ where
     F: FnOnce() -> Fut,
     Fut: Future<Output = ()>,
 {
-    let env_vars = [("APP_BASE_URL", Some("http://localhost:5150"))];
+    let env_vars = [
+        ("APP_BASE_URL", Some("http://localhost:5150")),
+        ("AUTH_CLIENT_SECRET", Some("auth-client-secret")),
+        ("AUTH_COOKIE_SECRET", Some("auth-cookie-secret")),
+    ];
     temp_env::async_with_vars(env_vars, test()).await;
 }

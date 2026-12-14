@@ -1,5 +1,5 @@
 # Build stage
-FROM node:26.14.0 AS build
+FROM node:26.15.0 AS build
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN npm install -g pnpm@9.6.0
